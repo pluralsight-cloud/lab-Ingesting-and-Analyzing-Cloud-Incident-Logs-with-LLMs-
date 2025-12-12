@@ -1,0 +1,403 @@
+2025-08-20T08:20:00.395222Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=87.8ms StatusCode=200
+2025-08-20T08:20:01.394488Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=22.1ms StatusCode=200
+2025-08-20T08:20:02.027915Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=88.6ms StatusCode=200
+2025-08-20T08:20:02.503592Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=35.2ms StatusCode=200
+2025-08-20T08:20:02.930033Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=90.6ms StatusCode=200
+2025-08-20T08:20:03.798465Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=96.6ms StatusCode=200
+2025-08-20T08:20:04.548566Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=51.7ms StatusCode=200
+2025-08-20T08:20:05.379257Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=36.9ms StatusCode=200
+2025-08-20T08:20:05.897805Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=83.4ms StatusCode=200
+2025-08-20T08:20:06.310032Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=84.0ms StatusCode=200
+2025-08-20T08:20:06.900245Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=74.7ms StatusCode=200
+2025-08-20T08:20:07.552007Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=68.1ms StatusCode=200
+2025-08-20T08:20:08.101649Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=65.4ms StatusCode=200
+2025-08-20T08:20:08.672965Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=96.9ms StatusCode=200
+2025-08-20T08:20:09.596810Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=31.4ms StatusCode=200
+2025-08-20T08:20:10.320291Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=32.5ms StatusCode=200
+2025-08-20T08:20:11.412073Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=71.2ms StatusCode=200
+2025-08-20T08:20:12.440026Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=25.0ms StatusCode=200
+2025-08-20T08:20:12.940178Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=34.4ms StatusCode=200
+2025-08-20T08:20:13.434620Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=48.5ms StatusCode=200
+2025-08-20T08:20:13.860921Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=50.6ms StatusCode=200
+2025-08-20T08:20:14.328619Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=71.9ms StatusCode=200
+2025-08-20T08:20:14.915888Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=95.7ms StatusCode=200
+2025-08-20T08:20:15.778241Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=65.4ms StatusCode=200
+2025-08-20T08:20:16.626521Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=69.1ms StatusCode=200
+2025-08-20T08:20:17.308686Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=71.3ms StatusCode=200
+2025-08-20T08:20:18.303320Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=81.2ms StatusCode=200
+2025-08-20T08:20:19.322842Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=96.9ms StatusCode=200
+2025-08-20T08:20:19.816252Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=72.7ms StatusCode=200
+2025-08-20T08:20:20.219158Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=44.9ms StatusCode=200
+2025-08-20T08:20:20.867470Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=36.9ms StatusCode=200
+2025-08-20T08:20:21.520994Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=61.6ms StatusCode=200
+2025-08-20T08:20:22.039944Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=28.9ms StatusCode=200
+2025-08-20T08:20:22.538575Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=47.2ms StatusCode=200
+2025-08-20T08:20:23.063318Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=48.4ms StatusCode=200
+2025-08-20T08:20:23.874890Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=50.3ms StatusCode=200
+2025-08-20T08:20:24.419013Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=47.7ms StatusCode=200
+2025-08-20T08:20:25.392286Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=33.9ms StatusCode=200
+2025-08-20T08:20:25.797325Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=82.4ms StatusCode=200
+2025-08-20T08:20:26.381654Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=98.6ms StatusCode=200
+2025-08-20T08:20:27.114710Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=35.8ms StatusCode=200
+2025-08-20T08:20:27.580807Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=99.9ms StatusCode=200
+2025-08-20T08:20:28.103686Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=50.7ms StatusCode=200
+2025-08-20T08:20:28.738492Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=49.8ms StatusCode=200
+2025-08-20T08:20:29.251991Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=57.7ms StatusCode=200
+2025-08-20T08:20:30.170750Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=98.3ms StatusCode=200
+2025-08-20T08:20:31.068649Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=76.4ms StatusCode=200
+2025-08-20T08:20:31.495503Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=50.4ms StatusCode=200
+2025-08-20T08:20:32.530998Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=43.5ms StatusCode=200
+2025-08-20T08:20:33.539455Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=35.7ms StatusCode=200
+2025-08-20T08:20:34.650820Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=96.4ms StatusCode=200
+2025-08-20T08:20:35.205272Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=65.9ms StatusCode=200
+2025-08-20T08:20:35.803597Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=69.6ms StatusCode=200
+2025-08-20T08:20:36.383716Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=87.8ms StatusCode=200
+2025-08-20T08:20:37.411501Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=98.3ms StatusCode=200
+2025-08-20T08:20:38.496181Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=51.0ms StatusCode=200
+2025-08-20T08:20:39.284263Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=66.8ms StatusCode=200
+2025-08-20T08:20:39.878329Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=86.9ms StatusCode=200
+2025-08-20T08:20:40.377929Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=99.4ms StatusCode=200
+2025-08-20T08:20:41.095814Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=26.9ms StatusCode=200
+2025-08-20T08:20:41.622729Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=56.6ms StatusCode=200
+2025-08-20T08:20:42.262602Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=32.4ms StatusCode=200
+2025-08-20T08:20:42.681820Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=90.6ms StatusCode=200
+2025-08-20T08:20:43.739008Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=36.1ms StatusCode=200
+2025-08-20T08:20:44.382627Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=31.0ms StatusCode=200
+2025-08-20T08:20:45.385279Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=72.8ms StatusCode=200
+2025-08-20T08:20:46.470149Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=76.2ms StatusCode=200
+2025-08-20T08:20:47.467819Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=87.8ms StatusCode=200
+2025-08-20T08:20:48.178288Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=72.6ms StatusCode=200
+2025-08-20T08:20:48.983805Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=83.4ms StatusCode=200
+2025-08-20T08:20:49.569464Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=48.5ms StatusCode=200
+2025-08-20T08:20:50.286579Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=24.2ms StatusCode=200
+2025-08-20T08:20:51.059199Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=30.8ms StatusCode=200
+2025-08-20T08:20:51.783672Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=57.1ms StatusCode=200
+2025-08-20T08:20:52.345938Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=90.7ms StatusCode=200
+2025-08-20T08:20:53.193648Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=63.2ms StatusCode=200
+2025-08-20T08:20:53.696658Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=70.1ms StatusCode=200
+2025-08-20T08:20:54.563628Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=82.4ms StatusCode=200
+2025-08-20T08:20:55.065745Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=32.8ms StatusCode=200
+2025-08-20T08:20:55.954410Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=21.1ms StatusCode=200
+2025-08-20T08:20:56.584950Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=56.0ms StatusCode=200
+2025-08-20T08:20:57.170134Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=77.3ms StatusCode=200
+2025-08-20T08:20:57.800730Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=28.3ms StatusCode=200
+2025-08-20T08:20:58.182547Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=49.2ms StatusCode=200
+2025-08-20T08:20:58.647852Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=51.9ms StatusCode=200
+2025-08-20T08:20:59.112623Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=32.5ms StatusCode=200
+2025-08-20T08:21:00.186623Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=23.7ms StatusCode=200
+2025-08-20T08:21:01.270264Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=37.7ms StatusCode=200
+2025-08-20T08:21:01.992238Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=37.7ms StatusCode=200
+2025-08-20T08:21:02.816218Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=31.8ms StatusCode=200
+2025-08-20T08:21:03.433169Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=62.2ms StatusCode=200
+2025-08-20T08:21:04.118273Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=78.6ms StatusCode=200
+2025-08-20T08:21:05.007835Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=40.7ms StatusCode=200
+2025-08-20T08:21:05.542135Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=90.6ms StatusCode=200
+2025-08-20T08:21:06.106887Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=64.4ms StatusCode=200
+2025-08-20T08:21:07.208896Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=67.6ms StatusCode=200
+2025-08-20T08:21:07.633771Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=46.7ms StatusCode=200
+2025-08-20T08:21:08.450117Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=65.4ms StatusCode=200
+2025-08-20T08:21:09.132460Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=72.6ms StatusCode=200
+2025-08-20T08:21:09.760128Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=23.2ms StatusCode=200
+2025-08-20T08:21:10.673150Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=90.9ms StatusCode=200
+2025-08-20T08:21:11.333096Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=88.2ms StatusCode=200
+2025-08-20T08:21:12.364523Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=72.0ms StatusCode=200
+2025-08-20T08:21:13.475853Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=94.2ms StatusCode=200
+2025-08-20T08:21:14.324910Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=35.4ms StatusCode=200
+2025-08-20T08:21:14.851078Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=55.9ms StatusCode=200
+2025-08-20T08:21:15.911171Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=33.3ms StatusCode=200
+2025-08-20T08:21:16.842505Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=98.7ms StatusCode=200
+2025-08-20T08:21:17.433874Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=74.4ms StatusCode=200
+2025-08-20T08:21:17.867052Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=71.6ms StatusCode=200
+2025-08-20T08:21:18.247852Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=53.9ms StatusCode=200
+2025-08-20T08:21:18.756217Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=34.5ms StatusCode=200
+2025-08-20T08:21:19.576490Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=48.2ms StatusCode=200
+2025-08-20T08:21:20.551248Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=22.6ms StatusCode=200
+2025-08-20T08:21:21.133922Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=20.4ms StatusCode=200
+2025-08-20T08:21:21.897451Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=65.6ms StatusCode=200
+2025-08-20T08:21:22.458829Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=80.0ms StatusCode=200
+2025-08-20T08:21:23.090356Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=27.8ms StatusCode=200
+2025-08-20T08:21:23.586584Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=39.7ms StatusCode=200
+2025-08-20T08:21:24.226788Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=99.2ms StatusCode=200
+2025-08-20T08:21:25.149978Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=70.3ms StatusCode=200
+2025-08-20T08:21:26.116270Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=47.1ms StatusCode=200
+2025-08-20T08:21:26.830291Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=47.4ms StatusCode=200
+2025-08-20T08:21:27.662596Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=40.2ms StatusCode=200
+2025-08-20T08:21:28.770133Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=54.7ms StatusCode=200
+2025-08-20T08:21:29.871910Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=25.6ms StatusCode=200
+2025-08-20T08:21:30.429138Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=88.1ms StatusCode=200
+2025-08-20T08:21:30.806114Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=59.7ms StatusCode=200
+2025-08-20T08:21:31.814433Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=26.3ms StatusCode=200
+2025-08-20T08:21:32.429070Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=48.0ms StatusCode=200
+2025-08-20T08:21:33.544206Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=88.0ms StatusCode=200
+2025-08-20T08:21:34.385958Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=85.8ms StatusCode=200
+2025-08-20T08:21:35.032267Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=23.1ms StatusCode=200
+2025-08-20T08:21:35.545878Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=42.9ms StatusCode=200
+2025-08-20T08:21:36.370198Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=89.2ms StatusCode=200
+2025-08-20T08:21:37.181819Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=99.4ms StatusCode=200
+2025-08-20T08:21:38.233020Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=51.8ms StatusCode=200
+2025-08-20T08:21:38.921157Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=38.6ms StatusCode=200
+2025-08-20T08:21:39.666804Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=40.1ms StatusCode=200
+2025-08-20T08:21:40.685352Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=85.4ms StatusCode=200
+2025-08-20T08:21:41.664522Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=40.7ms StatusCode=200
+2025-08-20T08:21:42.349749Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=30.8ms StatusCode=200
+2025-08-20T08:21:42.913456Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=30.8ms StatusCode=200
+2025-08-20T08:21:43.351520Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=96.2ms StatusCode=200
+2025-08-20T08:21:44.263363Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=20.1ms StatusCode=200
+2025-08-20T08:21:45.033274Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=30.6ms StatusCode=200
+2025-08-20T08:21:45.796428Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=89.1ms StatusCode=200
+2025-08-20T08:21:46.269796Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=92.3ms StatusCode=200
+2025-08-20T08:21:47.172847Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=50.9ms StatusCode=200
+2025-08-20T08:21:48.030480Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=42.7ms StatusCode=200
+2025-08-20T08:21:48.513948Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=29.7ms StatusCode=200
+2025-08-20T08:21:49.528888Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=36.8ms StatusCode=200
+2025-08-20T08:21:49.940131Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=90.5ms StatusCode=200
+2025-08-20T08:21:50.944843Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=24.7ms StatusCode=200
+2025-08-20T08:21:51.695971Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=85.2ms StatusCode=200
+2025-08-20T08:21:52.775170Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=73.9ms StatusCode=200
+2025-08-20T08:21:53.266299Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=51.3ms StatusCode=200
+2025-08-20T08:21:53.702025Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=78.9ms StatusCode=200
+2025-08-20T08:21:54.756266Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=49.0ms StatusCode=200
+2025-08-20T08:21:55.731559Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=81.8ms StatusCode=200
+2025-08-20T08:21:56.582620Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=30.6ms StatusCode=200
+2025-08-20T08:21:57.202665Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=89.0ms StatusCode=200
+2025-08-20T08:21:57.973922Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=67.0ms StatusCode=200
+2025-08-20T08:21:58.897793Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=65.2ms StatusCode=200
+2025-08-20T08:21:59.749734Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=87.4ms StatusCode=200
+2025-08-20T08:22:00.477052Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=30.0ms StatusCode=200
+2025-08-20T08:22:01.312470Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=90.0ms StatusCode=200
+2025-08-20T08:22:02.311790Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=49.8ms StatusCode=200
+2025-08-20T08:22:03.192103Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=37.1ms StatusCode=200
+2025-08-20T08:22:03.805604Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=26.1ms StatusCode=200
+2025-08-20T08:22:04.544656Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=88.3ms StatusCode=200
+2025-08-20T08:22:05.498937Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=61.2ms StatusCode=200
+2025-08-20T08:22:05.886986Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=30.5ms StatusCode=200
+2025-08-20T08:22:06.749162Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=52.1ms StatusCode=200
+2025-08-20T08:22:07.764198Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=79.8ms StatusCode=200
+2025-08-20T08:22:08.289788Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=48.0ms StatusCode=200
+2025-08-20T08:22:09.150012Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=99.3ms StatusCode=200
+2025-08-20T08:22:09.747227Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=95.8ms StatusCode=200
+2025-08-20T08:22:10.257798Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=31.8ms StatusCode=200
+2025-08-20T08:22:10.676146Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=79.5ms StatusCode=200
+2025-08-20T08:22:11.374601Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=27.2ms StatusCode=200
+2025-08-20T08:22:12.441432Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=62.0ms StatusCode=200
+2025-08-20T08:22:13.248115Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=98.4ms StatusCode=200
+2025-08-20T08:22:13.808108Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=28.1ms StatusCode=200
+2025-08-20T08:22:14.801518Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=93.4ms StatusCode=200
+2025-08-20T08:22:15.842668Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=50.2ms StatusCode=200
+2025-08-20T08:22:16.653717Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=69.0ms StatusCode=200
+2025-08-20T08:22:17.066478Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=35.8ms StatusCode=200
+2025-08-20T08:22:17.990889Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=36.6ms StatusCode=200
+2025-08-20T08:22:18.800626Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=21.0ms StatusCode=200
+2025-08-20T08:22:19.206494Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=40.9ms StatusCode=200
+2025-08-20T08:22:20.071592Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=82.3ms StatusCode=200
+2025-08-20T08:22:20.788961Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=81.6ms StatusCode=200
+2025-08-20T08:22:21.766266Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=21.4ms StatusCode=200
+2025-08-20T08:22:22.817294Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=33.2ms StatusCode=200
+2025-08-20T08:22:23.893440Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=36.8ms StatusCode=200
+2025-08-20T08:22:24.687503Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=68.6ms StatusCode=200
+2025-08-20T08:22:25.794740Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=61.6ms StatusCode=200
+2025-08-20T08:22:26.578568Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=95.6ms StatusCode=200
+2025-08-20T08:22:27.553196Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=69.2ms StatusCode=200
+2025-08-20T08:22:28.654858Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=32.3ms StatusCode=200
+2025-08-20T08:22:29.383467Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=31.9ms StatusCode=200
+2025-08-20T08:22:30.100961Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=97.5ms StatusCode=200
+2025-08-20T08:22:31.132585Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=32.0ms StatusCode=200
+2025-08-20T08:22:31.511691Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=41.5ms StatusCode=200
+2025-08-20T08:22:32.198159Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=30.9ms StatusCode=200
+2025-08-20T08:22:32.762612Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=31.8ms StatusCode=200
+2025-08-20T08:22:33.757553Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=60.6ms StatusCode=200
+2025-08-20T08:22:34.554347Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=28.4ms StatusCode=200
+2025-08-20T08:22:35.202650Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=28.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:35.725731Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=29.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:36.579111Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=15.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:37.370363Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=16.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:38.364334Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=20.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:39.279381Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=27.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:39.886580Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=16.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:40.797430Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=29.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:41.908312Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=18.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:42.801540Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=15.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:43.562874Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=20.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:44.317871Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=28.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:45.420456Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=28.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:46.247839Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=27.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:46.828641Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=23.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:47.713817Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=27.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:48.541430Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=26.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:49.086915Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=28.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:49.741985Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=20.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:50.597772Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=18.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:51.251104Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=27.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:52.016915Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=18.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:52.786434Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=20.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:53.561951Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=26.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:54.406359Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=19.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:55.403696Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=19.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:56.441436Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=25.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:57.268843Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=27.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:57.873139Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=18.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:58.683204Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=22.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:22:59.206746Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=22.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:00.041328Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=26.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:00.579553Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=27.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:01.048678Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=26.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:01.896369Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=15.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:02.582124Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=29.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:03.351637Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=22.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:04.336599Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=15.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:04.941311Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=15.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:05.408067Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=23.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:06.385477Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=18.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:07.299840Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=26.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:08.081597Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=15.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:08.671812Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=18.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:09.627000Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=25.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:10.426286Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=23.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:11.400888Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=24.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:11.821731Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=17.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:12.273034Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=21.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:13.146751Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=18.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:13.782970Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=20.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:14.338318Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=16.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:14.777066Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=18.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:15.204781Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=24.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:16.088545Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=23.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:16.960415Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=28.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:17.554534Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=25.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:18.305054Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=17.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:19.113038Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=18.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:19.918801Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=21.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:20.397156Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=21.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:21.336562Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=25.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:22.044714Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=18.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:22.679253Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=21.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:23.620749Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=17.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:24.401210Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=15.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:24.884379Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=22.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:25.544613Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=21.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:25.968426Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=26.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:26.575671Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=27.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:27.430442Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=18.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:28.466264Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=21.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:29.197102Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=29.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:29.943370Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=25.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:30.801043Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=25.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:31.666982Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=15.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:32.642997Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=25.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:33.359295Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=19.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:33.970517Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=26.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:34.914751Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=29.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:35.708135Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=16.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:36.445634Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=22.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:36.865930Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=28.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:37.437789Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=16.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:38.412129Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=21.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:39.381220Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=15.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:40.377117Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=25.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:40.833568Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=15.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:41.409439Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=16.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:41.906578Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=24.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:42.340736Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=29.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:43.380103Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=27.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:43.913222Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=24.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:44.958020Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=28.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:45.817745Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=20.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:46.748416Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=21.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:47.728548Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=29.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:48.820035Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=26.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:49.713565Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=28.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:50.604306Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=28.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:51.667187Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=17.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:52.416567Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=23.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:52.830921Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=28.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:53.687902Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=16.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:54.366612Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=17.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:54.918841Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=22.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:55.790390Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=15.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:56.765302Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=20.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:57.641976Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=16.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:58.594839Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=17.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:23:59.615341Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=16.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:00.168901Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=28.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:00.903891Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=29.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:02.009480Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=22.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:02.493541Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=16.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:03.293476Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=24.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:03.835005Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=26.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:04.357722Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=26.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:04.808857Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=26.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:05.586428Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=27.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:06.369027Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=18.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:07.328679Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=20.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:08.052187Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=25.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:08.648054Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=27.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:09.404301Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=15.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:10.295684Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=19.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:11.379994Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=27.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:12.222688Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=15.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:13.335856Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=27.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:14.042257Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=19.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:14.963196Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=15.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:15.387624Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=21.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:16.494546Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=24.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:16.964702Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=28.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:17.582195Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=25.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:17.984373Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=20.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:18.729482Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=16.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:19.582723Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=23.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:20.674918Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=26.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:21.764057Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=25.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:22.678084Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=17.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:23.501561Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=27.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:24.096870Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=21.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:25.097311Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=16.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:26.160670Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=29.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:26.573348Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=28.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:27.318052Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=20.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:28.150007Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=18.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:28.661022Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=21.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:29.333006Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=15.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:30.283149Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=24.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:31.276273Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=15.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:31.680132Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=24.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:32.215192Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=21.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:32.821919Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=28.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:33.910134Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=25.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:34.329445Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=25.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:34.864250Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=19.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:35.905634Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=20.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:36.709575Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=28.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:37.485892Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=21.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:37.986321Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=23.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:38.821699Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=21.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:39.374777Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=22.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:40.316754Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=19.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:40.955407Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=23.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:41.654338Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=15.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:42.743606Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=26.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:43.507713Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=22.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:43.889558Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=23.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:44.547187Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=16.8ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:45.050438Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=29.7ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:45.954791Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=28.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:46.677435Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=17.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:47.284411Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=15.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:47.979789Z CosmosDB: Operation=insert DB=ecommerce Collection=orders Duration=26.5ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:48.970511Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=17.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:49.780478Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=17.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:50.679531Z CosmosDB: Operation=update DB=ecommerce Collection=carts Duration=17.2ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:51.317512Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=23.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:52.310509Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=25.4ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:53.125886Z CosmosDB: Operation=find DB=ecommerce Collection=users Duration=17.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:53.972494Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=24.0ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:54.373785Z CosmosDB: Operation=update DB=ecommerce Collection=products Duration=25.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:54.893951Z CosmosDB: Operation=insert DB=ecommerce Collection=users Duration=18.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:56.006362Z CosmosDB: Operation=find DB=ecommerce Collection=orders Duration=21.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:56.985403Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=26.3ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:58.028316Z CosmosDB: Operation=insert DB=ecommerce Collection=products Duration=23.9ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:58.652342Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=19.6ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:24:59.453026Z CosmosDB: Operation=find DB=ecommerce Collection=carts Duration=21.1ms StatusCode=429 Error='Request rate is large.'
+2025-08-20T08:25:00.161498Z CosmosDB: Operation=update DB=ecommerce Collection=orders Duration=81.5ms StatusCode=200
+2025-08-20T08:25:00.954705Z CosmosDB: Operation=insert DB=ecommerce Collection=carts Duration=57.2ms StatusCode=200
+2025-08-20T08:25:01.480094Z CosmosDB: Operation=update DB=ecommerce Collection=users Duration=21.9ms StatusCode=200
+2025-08-20T08:25:01.956058Z CosmosDB: Operation=find DB=ecommerce Collection=products Duration=96.6ms StatusCode=200

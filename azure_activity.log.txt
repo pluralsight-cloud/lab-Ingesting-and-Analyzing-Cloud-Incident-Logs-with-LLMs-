@@ -1,0 +1,328 @@
+2025-04-08T10:01:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm86 Status=Succeeded StatusCode=OK
+2025-04-08T10:03:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg38 Status=Started StatusCode=BadRequest
+2025-04-08T10:05:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg69 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T10:11:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm79 Status=Started StatusCode=BadRequest
+2025-04-08T10:13:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql50 Status=Succeeded StatusCode=OK
+2025-04-08T10:23:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql64 Status=Started StatusCode=BadRequest
+2025-04-08T10:29:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql18 Status=Started StatusCode=BadRequest
+2025-04-08T10:32:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg42 Status=Succeeded StatusCode=OK
+2025-04-08T10:40:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql59 Status=Started StatusCode=BadRequest
+2025-04-08T10:41:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg6 Status=Started StatusCode=BadRequest
+2025-04-08T10:45:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql88 Status=Started StatusCode=BadRequest
+2025-04-08T10:52:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg82 Status=Succeeded StatusCode=OK
+2025-04-08T10:54:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm85 Status=Started StatusCode=BadRequest
+2025-04-08T10:59:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg42 Status=Succeeded StatusCode=OK
+2025-04-08T11:00:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm46 Status=Succeeded StatusCode=OK
+2025-04-08T11:03:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg5 Status=Started StatusCode=BadRequest
+2025-04-08T11:05:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql8 Status=Started StatusCode=BadRequest
+2025-04-08T11:07:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm26 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T11:15:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm35 Status=Succeeded StatusCode=OK
+2025-04-08T11:21:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg8 Status=Succeeded StatusCode=OK
+2025-04-08T11:24:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm72 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T11:25:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql49 Status=Started StatusCode=BadRequest
+2025-04-08T11:29:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql65 Status=Succeeded StatusCode=OK
+2025-04-08T11:31:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm6 Status=Succeeded StatusCode=OK
+2025-04-08T11:34:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm5 Status=Succeeded StatusCode=OK
+2025-04-08T11:35:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql45 Status=Started StatusCode=BadRequest
+2025-04-08T11:42:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg14 Status=Succeeded StatusCode=OK
+2025-04-08T11:44:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql37 Status=Started StatusCode=BadRequest
+2025-04-08T11:47:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql19 Status=Started StatusCode=BadRequest
+2025-04-08T11:53:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm61 Status=Started StatusCode=BadRequest
+2025-04-08T12:05:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg88 Status=Succeeded StatusCode=OK
+2025-04-08T12:09:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm91 Status=Started StatusCode=BadRequest
+2025-04-08T12:12:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm85 Status=Started StatusCode=BadRequest
+2025-04-08T12:14:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm61 Status=Succeeded StatusCode=OK
+2025-04-08T12:20:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm94 Status=Started StatusCode=BadRequest
+2025-04-08T12:21:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg99 Status=Succeeded StatusCode=OK
+2025-04-08T12:26:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm33 Status=Succeeded StatusCode=OK
+2025-04-08T12:31:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm96 Status=Started StatusCode=BadRequest
+2025-04-08T12:35:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm95 Status=Succeeded StatusCode=OK
+2025-04-08T12:39:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg67 Status=Succeeded StatusCode=OK
+2025-04-08T12:40:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm95 Status=Succeeded StatusCode=OK
+2025-04-08T12:42:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql90 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T12:43:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql26 Status=Started StatusCode=BadRequest
+2025-04-08T12:46:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg62 Status=Started StatusCode=BadRequest
+2025-04-08T12:48:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm85 Status=Started StatusCode=BadRequest
+2025-04-08T12:50:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg73 Status=Started StatusCode=BadRequest
+2025-04-08T12:54:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql40 Status=Started StatusCode=BadRequest
+2025-04-08T12:56:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg47 Status=Succeeded StatusCode=OK
+2025-04-08T13:00:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg100 Status=Succeeded StatusCode=OK
+2025-04-08T13:02:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm63 Status=Started StatusCode=BadRequest
+2025-04-08T13:05:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg72 Status=Started StatusCode=BadRequest
+2025-04-08T13:07:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql83 Status=Succeeded StatusCode=OK
+2025-04-08T13:10:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql43 Status=Started StatusCode=BadRequest
+2025-04-08T13:11:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql65 Status=Started StatusCode=BadRequest
+2025-04-08T13:17:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg35 Status=Started StatusCode=BadRequest
+2025-04-08T13:18:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg98 Status=Started StatusCode=BadRequest
+2025-04-08T13:20:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm83 Status=Started StatusCode=BadRequest
+2025-04-08T13:23:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql53 Status=Succeeded StatusCode=OK
+2025-04-08T13:28:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql26 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T13:30:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm58 Status=Started StatusCode=BadRequest
+2025-04-08T13:37:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm16 Status=Succeeded StatusCode=OK
+2025-04-08T13:40:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm26 Status=Started StatusCode=BadRequest
+2025-04-08T13:43:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm31 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T13:47:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg12 Status=Succeeded StatusCode=OK
+2025-04-08T13:50:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg80 Status=Started StatusCode=BadRequest
+2025-04-08T13:52:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql62 Status=Started StatusCode=BadRequest
+2025-04-08T14:02:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm64 Status=Succeeded StatusCode=OK
+2025-04-08T14:03:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql81 Status=Started StatusCode=BadRequest
+2025-04-08T14:09:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm13 Status=Started StatusCode=BadRequest
+2025-04-08T14:14:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql60 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T14:15:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm40 Status=Succeeded StatusCode=OK
+2025-04-08T14:19:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql33 Status=Started StatusCode=BadRequest
+2025-04-08T14:29:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm93 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T14:31:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm74 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T14:37:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg99 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T14:41:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql49 Status=Succeeded StatusCode=OK
+2025-04-08T14:42:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm76 Status=Succeeded StatusCode=OK
+2025-04-08T14:44:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg15 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T14:48:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg1 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T14:52:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm77 Status=Succeeded StatusCode=OK
+2025-04-08T14:53:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm48 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T14:55:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg96 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T15:01:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm96 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T15:10:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg25 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T15:11:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm66 Status=Started StatusCode=BadRequest
+2025-04-08T15:12:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg33 Status=Started StatusCode=BadRequest
+2025-04-08T15:17:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql23 Status=Succeeded StatusCode=OK
+2025-04-08T15:23:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg85 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T15:24:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm69 Status=Started StatusCode=BadRequest
+2025-04-08T15:32:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg58 Status=Succeeded StatusCode=OK
+2025-04-08T15:33:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm30 Status=Succeeded StatusCode=OK
+2025-04-08T15:43:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql20 Status=Succeeded StatusCode=OK
+2025-04-08T15:44:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg56 Status=Succeeded StatusCode=OK
+2025-04-08T15:45:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg82 Status=Succeeded StatusCode=OK
+2025-04-08T15:47:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql79 Status=Started StatusCode=BadRequest
+2025-04-08T15:53:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm46 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T16:03:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql2 Status=Succeeded StatusCode=OK
+2025-04-08T16:06:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql29 Status=Succeeded StatusCode=OK
+2025-04-08T16:09:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm70 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T16:11:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql42 Status=Started StatusCode=BadRequest
+2025-04-08T16:16:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql35 Status=Succeeded StatusCode=OK
+2025-04-08T16:21:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg89 Status=Succeeded StatusCode=OK
+2025-04-08T16:22:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql66 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T16:26:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm89 Status=Started StatusCode=BadRequest
+2025-04-08T16:32:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm5 Status=Started StatusCode=BadRequest
+2025-04-08T16:35:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm36 Status=Started StatusCode=BadRequest
+2025-04-08T16:40:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm66 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T16:44:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg63 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T16:45:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql57 Status=Started StatusCode=BadRequest
+2025-04-08T16:46:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg91 Status=Succeeded StatusCode=OK
+2025-04-08T16:51:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm19 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T16:53:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg8 Status=Succeeded StatusCode=OK
+2025-04-08T17:03:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg9 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T17:09:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg8 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T17:16:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql41 Status=Started StatusCode=BadRequest
+2025-04-08T17:21:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql36 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T17:24:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm52 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T17:27:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg42 Status=Succeeded StatusCode=OK
+2025-04-08T17:34:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql84 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T17:40:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql54 Status=Started StatusCode=BadRequest
+2025-04-08T17:41:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql59 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T17:42:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg90 Status=Succeeded StatusCode=OK
+2025-04-08T17:45:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg82 Status=Succeeded StatusCode=OK
+2025-04-08T17:52:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm64 Status=Succeeded StatusCode=OK
+2025-04-08T17:53:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm33 Status=Started StatusCode=BadRequest
+2025-04-08T17:54:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm77 Status=Succeeded StatusCode=OK
+2025-04-08T17:57:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm95 Status=Started StatusCode=BadRequest
+2025-04-08T18:01:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg69 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T18:02:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg60 Status=Started StatusCode=BadRequest
+2025-04-08T18:03:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql11 Status=Started StatusCode=BadRequest
+2025-04-08T18:13:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg68 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T18:23:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql86 Status=Started StatusCode=BadRequest
+2025-04-08T18:25:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm18 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T18:29:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg2 Status=Started StatusCode=BadRequest
+2025-04-08T18:32:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm12 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T18:39:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql82 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T18:41:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg96 Status=Succeeded StatusCode=OK
+2025-04-08T18:43:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql20 Status=Succeeded StatusCode=OK
+2025-04-08T18:50:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql26 Status=Succeeded StatusCode=OK
+2025-04-08T18:58:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm58 Status=Started StatusCode=BadRequest
+2025-04-08T19:02:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql1 Status=Succeeded StatusCode=OK
+2025-04-08T19:04:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm91 Status=Started StatusCode=BadRequest
+2025-04-08T19:05:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm37 Status=Started StatusCode=BadRequest
+2025-04-08T19:09:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm55 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T19:22:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql79 Status=Succeeded StatusCode=OK
+2025-04-08T19:30:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql81 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T19:36:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql18 Status=Started StatusCode=BadRequest
+2025-04-08T19:40:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm95 Status=Succeeded StatusCode=OK
+2025-04-08T19:42:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg14 Status=Succeeded StatusCode=OK
+2025-04-08T19:43:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm31 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T19:44:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql37 Status=Started StatusCode=BadRequest
+2025-04-08T19:49:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg68 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T19:50:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg43 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T20:00:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm91 Status=Started StatusCode=BadRequest
+2025-04-08T20:08:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql18 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T20:10:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg70 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T20:11:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm82 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T20:15:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm18 Status=Succeeded StatusCode=OK
+2025-04-08T20:18:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm44 Status=Started StatusCode=BadRequest
+2025-04-08T20:19:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm56 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T20:25:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql35 Status=Succeeded StatusCode=OK
+2025-04-08T20:29:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql92 Status=Succeeded StatusCode=OK
+2025-04-08T20:32:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm28 Status=Succeeded StatusCode=OK
+2025-04-08T20:34:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql64 Status=Started StatusCode=BadRequest
+2025-04-08T20:36:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql18 Status=Started StatusCode=BadRequest
+2025-04-08T20:47:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg54 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T20:53:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm38 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T20:54:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg40 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T20:55:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm96 Status=Started StatusCode=BadRequest
+2025-04-08T20:58:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg44 Status=Succeeded StatusCode=OK
+2025-04-08T21:04:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql31 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T21:05:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg59 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T21:07:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql12 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T21:09:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm55 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T21:20:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm1 Status=Started StatusCode=BadRequest
+2025-04-08T21:23:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm58 Status=Succeeded StatusCode=OK
+2025-04-08T21:26:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm89 Status=Started StatusCode=BadRequest
+2025-04-08T21:33:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg8 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T21:38:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg51 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T21:51:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql77 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T21:59:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg82 Status=Started StatusCode=BadRequest
+2025-04-08T22:07:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql12 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T22:18:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg86 Status=Started StatusCode=BadRequest
+2025-04-08T22:23:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg38 Status=Succeeded StatusCode=OK
+2025-04-08T22:31:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg87 Status=Started StatusCode=BadRequest
+2025-04-08T22:37:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg30 Status=Started StatusCode=BadRequest
+2025-04-08T22:42:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg94 Status=Started StatusCode=BadRequest
+2025-04-08T22:50:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg34 Status=Started StatusCode=BadRequest
+2025-04-08T22:56:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql6 Status=Started StatusCode=BadRequest
+2025-04-08T22:58:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql6 Status=Started StatusCode=BadRequest
+2025-04-08T23:01:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg87 Status=Started StatusCode=BadRequest
+2025-04-08T23:08:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg69 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T23:09:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm86 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T23:14:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm5 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T23:17:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql19 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T23:18:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm100 Status=Succeeded StatusCode=OK
+2025-04-08T23:22:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql66 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T23:23:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm44 Status=Started StatusCode=BadRequest
+2025-04-08T23:24:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql39 Status=Started StatusCode=BadRequest
+2025-04-08T23:26:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm12 Status=Succeeded StatusCode=OK
+2025-04-08T23:29:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql65 Status=Started StatusCode=BadRequest
+2025-04-08T23:31:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg34 Status=Succeeded StatusCode=OK
+2025-04-08T23:32:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg22 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T23:44:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql87 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T23:48:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg40 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T23:49:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg40 Status=Succeeded StatusCode=OK
+2025-04-08T23:51:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm5 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T23:52:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql39 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-08T23:53:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg21 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-08T23:56:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm73 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T00:02:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg96 Status=Succeeded StatusCode=OK
+2025-04-09T00:07:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm89 Status=Succeeded StatusCode=OK
+2025-04-09T00:18:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql84 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T00:21:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg89 Status=Succeeded StatusCode=OK
+2025-04-09T00:23:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql27 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T00:28:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg48 Status=Succeeded StatusCode=OK
+2025-04-09T00:30:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg99 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T00:31:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm94 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T00:34:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm11 Status=Succeeded StatusCode=OK
+2025-04-09T00:41:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg1 Status=Succeeded StatusCode=OK
+2025-04-09T00:46:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql89 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T00:52:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg18 Status=Started StatusCode=BadRequest
+2025-04-09T00:54:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg95 Status=Started StatusCode=BadRequest
+2025-04-09T01:03:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm8 Status=Succeeded StatusCode=OK
+2025-04-09T01:05:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg27 Status=Started StatusCode=BadRequest
+2025-04-09T01:13:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql7 Status=Started StatusCode=BadRequest
+2025-04-09T01:29:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql96 Status=Succeeded StatusCode=OK
+2025-04-09T01:31:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg83 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T01:40:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql13 Status=Started StatusCode=BadRequest
+2025-04-09T01:46:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql57 Status=Succeeded StatusCode=OK
+2025-04-09T01:48:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql61 Status=Started StatusCode=BadRequest
+2025-04-09T01:50:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm19 Status=Succeeded StatusCode=OK
+2025-04-09T01:51:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm86 Status=Started StatusCode=BadRequest
+2025-04-09T02:00:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql25 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T02:01:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm88 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T02:06:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm94 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T02:16:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm10 Status=Succeeded StatusCode=OK
+2025-04-09T02:18:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql84 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T02:26:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm12 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T02:29:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg20 Status=Started StatusCode=BadRequest
+2025-04-09T02:30:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm33 Status=Started StatusCode=BadRequest
+2025-04-09T02:37:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql99 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T02:38:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg35 Status=Started StatusCode=BadRequest
+2025-04-09T02:39:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm36 Status=Started StatusCode=BadRequest
+2025-04-09T02:40:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql54 Status=Succeeded StatusCode=OK
+2025-04-09T02:51:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm91 Status=Succeeded StatusCode=OK
+2025-04-09T02:52:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql84 Status=Succeeded StatusCode=OK
+2025-04-09T02:53:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm63 Status=Started StatusCode=BadRequest
+2025-04-09T02:56:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql76 Status=Started StatusCode=BadRequest
+2025-04-09T02:57:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql12 Status=Succeeded StatusCode=OK
+2025-04-09T02:59:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg49 Status=Succeeded StatusCode=OK
+2025-04-09T03:02:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql100 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T03:03:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg12 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T03:08:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql34 Status=Started StatusCode=BadRequest
+2025-04-09T03:10:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm41 Status=Succeeded StatusCode=OK
+2025-04-09T03:20:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm68 Status=Succeeded StatusCode=OK
+2025-04-09T03:39:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql75 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T03:40:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm90 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T03:48:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql91 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T03:51:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql97 Status=Started StatusCode=BadRequest
+2025-04-09T03:52:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg5 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T03:54:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm55 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T04:00:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql86 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:02:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg3 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:03:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg53 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:06:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm76 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:08:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg46 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:22:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql66 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:24:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql36 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T04:28:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg44 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T04:30:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm72 Status=Succeeded StatusCode=OK
+2025-04-09T04:32:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg48 Status=Succeeded StatusCode=OK
+2025-04-09T04:36:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm82 Status=Succeeded StatusCode=OK
+2025-04-09T04:37:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql99 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T04:47:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql22 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:54:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql59 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:57:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql12 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T04:59:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql11 Status=Succeeded StatusCode=OK
+2025-04-09T05:14:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm46 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T05:15:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql10 Status=Started StatusCode=BadRequest
+2025-04-09T05:17:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm21 Status=Succeeded StatusCode=OK
+2025-04-09T05:19:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm18 Status=Started StatusCode=BadRequest
+2025-04-09T05:22:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm89 Status=Started StatusCode=BadRequest
+2025-04-09T05:24:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm17 Status=Started StatusCode=BadRequest
+2025-04-09T05:25:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql94 Status=Started StatusCode=BadRequest
+2025-04-09T05:30:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm76 Status=Succeeded StatusCode=OK
+2025-04-09T05:40:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg56 Status=Succeeded StatusCode=OK
+2025-04-09T05:51:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm79 Status=Started StatusCode=BadRequest
+2025-04-09T06:01:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg3 Status=Succeeded StatusCode=OK
+2025-04-09T06:04:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql31 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T06:21:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg89 Status=Succeeded StatusCode=OK
+2025-04-09T06:23:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql27 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T06:33:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql74 Status=Started StatusCode=BadRequest
+2025-04-09T06:49:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm5 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T06:55:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg1 Status=Succeeded StatusCode=OK
+2025-04-09T07:11:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql6 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T07:12:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm52 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T07:13:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql35 Status=Started StatusCode=BadRequest
+2025-04-09T07:29:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg20 Status=Started StatusCode=BadRequest
+2025-04-09T07:31:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg83 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T07:32:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm11 Status=Succeeded StatusCode=OK
+2025-04-09T07:44:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql75 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T07:46:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm91 Status=Started StatusCode=BadRequest
+2025-04-09T07:56:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql84 Status=Succeeded StatusCode=OK
+2025-04-09T08:02:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql7 Status=Failed StatusCode=BadRequest Error='Invalid configuration'
+2025-04-09T08:05:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql100 Status=Started StatusCode=BadRequest
+2025-04-09T08:14:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm73 Status=Succeeded StatusCode=OK
+2025-04-09T08:15:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg62 Status=Succeeded StatusCode=OK
+2025-04-09T08:16:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm23 Status=Succeeded StatusCode=OK
+2025-04-09T08:24:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql69 Status=Succeeded StatusCode=OK
+2025-04-09T08:25:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql14 Status=Started StatusCode=BadRequest
+2025-04-09T08:26:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm70 Status=Started StatusCode=BadRequest
+2025-04-09T08:28:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/write Resource=sql16 Status=Succeeded StatusCode=OK
+2025-04-09T08:29:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql72 Status=Succeeded StatusCode=OK
+2025-04-09T08:34:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql52 Status=Succeeded StatusCode=OK
+2025-04-09T08:39:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg82 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T08:42:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg23 Status=Succeeded StatusCode=OK
+2025-04-09T08:44:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql19 Status=Succeeded StatusCode=OK
+2025-04-09T08:52:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/update Resource=sql18 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T08:53:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/write Resource=nsg74 Status=Started StatusCode=BadRequest
+2025-04-09T08:57:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql6 Status=Succeeded StatusCode=OK
+2025-04-09T09:01:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm29 Status=Started StatusCode=BadRequest
+2025-04-09T09:03:00Z AzureActivity: Operation=Microsoft.Network/networkSecurityGroups/update Resource=nsg12 Status=Started StatusCode=BadRequest
+2025-04-09T09:09:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm44 Status=Succeeded StatusCode=OK
+2025-04-09T09:12:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/delete Resource=vm42 Status=Succeeded StatusCode=OK
+2025-04-09T09:20:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/write Resource=vm60 Status=Succeeded StatusCode=OK
+2025-04-09T09:23:00Z AzureActivity: Operation=Microsoft.Sql/servers/databases/delete Resource=sql7 Status=Failed StatusCode=BadRequest Error='Resource not found'
+2025-04-09T09:24:00Z AzureActivity: Operation=Microsoft.Compute/virtualMachines/start Resource=vm10 Status=Started StatusCode=BadRequest
